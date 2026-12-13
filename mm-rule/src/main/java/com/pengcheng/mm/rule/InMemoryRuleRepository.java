@@ -2,6 +2,8 @@ package com.pengcheng.mm.rule;
 
 import com.pengcheng.mm.rule.model.MatchRule;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
@@ -28,6 +30,11 @@ public class InMemoryRuleRepository implements RuleRepository {
         return store.values().stream()
                 .filter(r -> r.getGame().equals(game) && r.getMode().equals(mode))
                 .max((a, b) -> a.getVersion().compareTo(b.getVersion()));
+    }
+
+    @Override
+    public List<MatchRule> all() {
+        return new ArrayList<>(store.values());
     }
 
     private String key(String game, String mode, String version) {

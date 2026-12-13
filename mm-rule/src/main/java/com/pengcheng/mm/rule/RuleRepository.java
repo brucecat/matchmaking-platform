@@ -2,6 +2,7 @@ package com.pengcheng.mm.rule;
 
 import com.pengcheng.mm.rule.model.MatchRule;
 
+import java.util.List;
 import java.util.Optional;
 
 /**
@@ -23,4 +24,9 @@ public interface RuleRepository {
      * 按游戏+玩法检索最新规则
      */
     Optional<MatchRule> findLatest(String game, String mode);
+
+    /**
+     * 返回所有规则
+     */
+    List<MatchRule> all();
 }

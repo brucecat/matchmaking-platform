@@ -91,4 +91,38 @@ public class MatchController {
     public List<MatchReplayRecorder.ReplayEvent> replayEvents() {
         return service.getReplayRecorder().allEvents();
     }
+
+    /** 匹配质量 KPI（公平性 + 效率） */
+    @GetMapping("/match/metrics")
+    public Map<String, Object> metrics() {
+        return service.qualityMetrics();
+    }
+
+    /** 等待队列玩家明细 */
+    @GetMapping("/match/queue")
+    public List<Map<String, Object>> queue() {
+        return service.waitingPlayers();
+    }
+
+    /** 一致性哈希分片路由 */
+    @GetMapping("/match/shard-routing")
+    public List<Map<String, Object>> shardRouting() {
+        return service.shardRouting();
+    }
+
+    /** 批量注入演示玩家（玩家模拟器） */
+    @PostMapping("/match/inject")
+    public Map<String, Object> inject(@RequestBody Map<String, Object> body) {
+        int count = ((Number) body.getOrDefault("count", 5)).intValue();
+        int rankBucket = ((Number) body.getOrDefault("rankBucket", 13)).intValue();
+        String device = (String) body.getOrDefault("device", "pc");
+        String region = (String) body.getOrDefault("region", "cn-east");
+        return service.injectPlayers(count, rankBucket, device, region);
+    }
+
+    /** 查看规则列表 */
+    @GetMapping("/rules")
+    public List<?> rules() {
+        return service.getRuleRepository().all();
+    }
 }

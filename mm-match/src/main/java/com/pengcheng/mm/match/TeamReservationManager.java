@@ -78,4 +78,11 @@ public class TeamReservationManager {
     public Reservation get(String teamId) {
         return reservations.get(teamId);
     }
+
+    /**
+     * 当前预占数量
+     */
+    public int count() {
+        return reservations.size();
+    }
 }
