@@ -2,7 +2,7 @@
   <el-container class="layout">
     <el-header class="header">
       <h1>智能匹配与对局编排平台</h1>
-      <span class="subtitle">网易游戏核心系统 Demo 还原 · Spring Boot 3 + 最小费用流 + 一致性哈希</span>
+      <span class="subtitle">多人竞技匹配与对局编排 Demo · Spring Boot 3 + 最小费用流 + 一致性哈希</span>
     </el-header>
 
     <el-main>

@@ -16,7 +16,7 @@
     <version>1.0.0</version>
     <packaging>pom</packaging>
     <name>matchmaking-platform</name>
-    <description>网易游戏智能匹配与对局编排平台 Demo 还原（去中台技术栈，Java 21 + Spring Boot 3）</description>
+    <description>多人竞技智能匹配与对局编排平台 Demo（Java 21 + Spring Boot 3）</description>
 
     <modules>
         <module>mm-common</module>

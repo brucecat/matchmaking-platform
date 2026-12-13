@@ -1,6 +1,6 @@
-# 网易游戏智能匹配与对局编排平台（Demo 还原）
+# 智能匹配与对局编排平台（Demo 还原）
 
-> 基于网易游戏核心系统「智能匹配与对局编排平台」的项目经历还原，**去掉公司中台技术栈**（Dubbo、Nacos、Etcd、Flink、网易轻舟、Kubernetes），核心用 **Java 21 + Spring Boot 3 + Maven 多模块** 重建，实现完整的前后端 Demo。
+> 面向多人竞技、派对及 MMO 玩法的统一匹配与对局编排系统，**去掉重中台技术栈**（Dubbo、Nacos、Etcd、Flink、Kubernetes），核心用 **Java 21 + Spring Boot 3 + Maven 多模块** 重建，实现完整的前后端 Demo。
 
 ## 项目定位
 
