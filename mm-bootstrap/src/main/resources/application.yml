@@ -1,0 +1,26 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: matchmaking-platform
+  # 中间件均为可选：未配置时不强制连接，demo 用内存实现兜底
+  data:
+    redis:
+      host: ${REDIS_HOST:111.228.10.93}
+      port: ${REDIS_PORT:6379}
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:111.228.10.93:9092}
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://111.228.10.93:3307/matchmaking?useSSL=false&serverTimezone=Asia/Shanghai}
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:root123}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.pengcheng.mm: INFO
